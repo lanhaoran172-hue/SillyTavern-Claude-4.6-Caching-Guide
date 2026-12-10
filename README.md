@@ -5,7 +5,7 @@ Running long-context roleplay (50k–100k+ tokens of lorebooks, character cards,
 This repository shares:
 1. A clean, low-slop **System Prompt Preset** tuned for Claude 4.6 long-form creative writing & RP.
 2. How to verify **Native Anthropic Prompt Caching** in SillyTavern so you only pay ~10% on cached context reads instead of full input price every turn.
-
+3. **Cline (VS Code / Cursor) Guide:** [Cut Cline API Costs by Up to 90% with Native Prompt Caching](./docs/cline-prompt-caching-guide.md)
 ---
 
 ## 1. How to Enable & Verify Prompt Caching in SillyTavern
